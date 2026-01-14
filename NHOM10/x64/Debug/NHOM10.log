@@ -1,0 +1,9 @@
+﻿  main.cpp
+  NgaySinh.cpp
+  QuanLySinhVien.cpp
+D:\12\NHOM10\NHOM10\QuanLySinhVien.cpp(1422,18): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\12\NHOM10\NHOM10\QuanLySinhVien.cpp(1457,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\12\NHOM10\NHOM10\QuanLySinhVien.cpp(1461,34): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  SinhVien.cpp
+  Generating Code...
+  NHOM10.vcxproj -> D:\12\NHOM10\x64\Debug\NHOM10.exe
